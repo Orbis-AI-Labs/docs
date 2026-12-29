@@ -47,8 +47,9 @@
   },
   "navbar": {
     "primary": {
-      "type": "github",
-      "href": "https://github.com/Orbis-AI-Labs/orbis2"
+      "type": "button",
+      "label": "Orbis website",
+      "href": "https://meetorbis.com"
     }
   },
   "navigation": {
